@@ -79,3 +79,10 @@ Use spotless for code format.
 # Help
 
 Please fork and PR to improve the project.
+
+## Verification
+
+This repository has been verified to work with the following commands:
+- `./gradlew spotlessJavaCheck` - Code formatting verification
+- `./gradlew test` - Run test suite
+- `./gradlew bootRun` - Start the application
